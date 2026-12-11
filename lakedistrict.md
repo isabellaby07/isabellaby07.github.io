@@ -1,3 +1,5 @@
+[Home](index.html) | [About](about.html) | [Resume](resume.html) | [Lake District](lakedistrict.html) | [Wildfires](wildfires.html) [Kilauea](kilauea.html) | [Diseasemapping](diseasemapping.html) 
+
 # Lake District National Park
 ![Lake District Map showing the National Parks within the District and their peaks] (images/lakedistrict.png)
 
