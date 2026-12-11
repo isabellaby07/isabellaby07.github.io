@@ -1,3 +1,5 @@
+[Home](index.html) | [About](about.html) | [Resume](resume.html) | [Lake District](lakedistrict.html) | [Wildfires](wildfires.html) [Kilauea](kilauea.html) | [Diseasemapping](diseasemapping.html) 
+
 ## US Wildfires
 
 ![wildfire locations in Washington, Oregon, and Idaho, with a list of fires on the left and Fire Impacts totals on the right](images/wildfires.png)
