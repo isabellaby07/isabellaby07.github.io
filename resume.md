@@ -1,6 +1,6 @@
 [Home](index.html) | [About](about.html) | [Resume](resume.html) | [Lake District](lakedistrict.html) | [Wildfires](wildfires.html) [Kilauea](kilauea.html) | [Diseasemapping](diseasemapping.html) 
 ## Resume
- 
+[Download as PDF](Isabella_resume.pdf)
 OBJECTIVE
 - Reliable and mature 19 year old seeking a part-time position to further advance knowledge and skills.
 EDUCATION
@@ -26,3 +26,5 @@ AWARDS & ACKNOWLEDGEMENTS
     - Awarded for having 4.0 GPA
 - Academic Award/Faculty Honor Award x5 CVHS : 1/24/22, 2/1/23, 8/22,23, 1/24/24, 8/27/24
     - Awarded for having 3.5 and up GPA
+ 
+ [Back to all projects](index.html)
