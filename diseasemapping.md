@@ -5,7 +5,7 @@
 **Tools:** ArcGIS Online
 **Completed** 2026
 
-![The disease mapping lab went over Covid-19 rates, counts, and population density layers to see how they may be correlation or causation. We see that with largely populated areas have larger counts of Covid-19 cases. However the rates are higher in less populated areas. (images/Screenshot 2026-10-11 073022.png)
+![The disease mapping lab went over Covid-19 rates, counts, and population density layers to see how they may be correlation or causation. We see that with largely populated areas have larger counts of Covid-19 cases. However the rates are higher in less populated areas.](images/Screenshot2026-10-11073022.png)
 
 **Question:** The geographic question that this map answers is which areas had the highest rates of Covid-19 Cases and which areas had the most Covid-19 Cases.
 
@@ -18,3 +18,5 @@
 **A limitation of this map** The limitation of this map would be that the size of the circles for the Covid-19 counts did not have a number set that correlated to a certain size so you could not get specific with it, just generalized information.
 
 **What I would do differently** Next time I would make a legend for the circle sizes. 
+
+[Back to all projects](index.html)
