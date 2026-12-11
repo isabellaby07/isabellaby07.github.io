@@ -1,6 +1,9 @@
 [Home](index.html) | [About](about.html) | [Resume](resume.html) | [Lake District](lakedistrict.html) | [Wildfires](wildfires.html) [Kilauea](kilauea.html) | [Diseasemapping](diseasemapping.html) 
 
 # Lake District National Park
+**Tools:** ArcGIS Online
+**Completed:** 2026
+
 ![Lake District Map showing the National Parks within the District and their peaks] (images/lakedistrict.png)
 
 **Question:** This map answers the question of, Where are the peaks concentrated inside Lake District National Park?
@@ -13,8 +16,6 @@
 
 **A limitation of this map:** A limitation of this map is that it is only set to show the triangles for peaks in Lake District National Park so you would not be able to compare with the other National Parks highlighted in the map. 
 
-## What the map shows
-The map shows the different National Parks part of the Lake District in England and it showcases their mountain peaks. The green triangles stand for the individual peaks. They are clustered most densely around the central fells of Scafell Pike and Helvellyn. 
+**What I would do differently:** Next time I would adjust the visibility range of the peaks and add to the other national parks.
 
-## What I learned
-I learned in this lab how scale dependency works in ArcGIS Online. For example the peaks layer only shows after you zoom to a certain point. 
+[Back to all projects](index.html)
