@@ -4,7 +4,7 @@
 **Tools:** ArcGIS Online
 **Completed:** 2026
 
-![Lake District Map showing the National Parks within the District and their peaks] (images/lakedistrict.png)
+![Lake District Map showing the National Parks within the District and their peaks](images/lakedistrict.png)
 
 **Question:** This map answers the question of, Where are the peaks concentrated inside Lake District National Park?
 
