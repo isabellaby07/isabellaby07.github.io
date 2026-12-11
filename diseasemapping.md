@@ -1,3 +1,5 @@
+[Home](index.html) | [About](about.html) | [Resume](resume.html) | [Lake District](lakedistrict.html) | [Wildfires](wildfires.html) [Kilauea](kilauea.html) | [Diseasemapping](diseasemapping.html) 
+
 ## Disease Mapping
 
 ![The disease mapping lab went over Covid-19 rates, counts, and population density layers to see how they may be correlation or causation. We see that with largely populated areas have larger counts of Covid-19 cases. However the rates are higher in less populated areas. (images/Screenshot 2026-10-11 073022.png)
